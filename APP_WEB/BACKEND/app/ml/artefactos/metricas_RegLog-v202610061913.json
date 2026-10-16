@@ -1,0 +1,208 @@
+{
+  "version": "RegLog-v202610061913",
+  "modelo_seleccionado": "Regresión logística",
+  "umbral_optimo": 0.03,
+  "dataset": {
+    "lecturas": 60107,
+    "viajes": 200,
+    "viajes_con_falla": 51,
+    "lecturas_prefalla": 1581,
+    "entrenamiento": 42312,
+    "validacion": 8918,
+    "prueba": 8877,
+    "entrenamiento_tras_smote": 82516
+  },
+  "metricas_ml": {
+    "exactitud": 0.9787,
+    "sensibilidad": 1.0,
+    "precision": 0.5962,
+    "f1": 0.747,
+    "auc": 0.9976,
+    "cost_score": 0.0282,
+    "cm": {
+      "TN": 8409,
+      "FP": 189,
+      "FN": 0,
+      "TP": 279
+    }
+  },
+  "metricas_regla_actual": {
+    "exactitud": 0.9006,
+    "sensibilidad": 0.9857,
+    "precision": 0.2385,
+    "f1": 0.3841,
+    "auc": null,
+    "cost_score": 0.1455,
+    "cm": {
+      "TN": 7720,
+      "FP": 878,
+      "FN": 4,
+      "TP": 275
+    }
+  },
+  "comparacion_modelos": {
+    "Regresión logística": {
+      "umbral": 0.03,
+      "validacion": {
+        "exactitud": 0.9847,
+        "sensibilidad": 0.996,
+        "precision": 0.6466,
+        "f1": 0.7841,
+        "auc": 0.9983,
+        "cost_score": 0.0267,
+        "cm": {
+          "TN": 8535,
+          "FP": 135,
+          "FN": 1,
+          "TP": 247
+        }
+      },
+      "prueba": {
+        "exactitud": 0.9787,
+        "sensibilidad": 1.0,
+        "precision": 0.5962,
+        "f1": 0.747,
+        "auc": 0.9976,
+        "cost_score": 0.0282,
+        "cm": {
+          "TN": 8409,
+          "FP": 189,
+          "FN": 0,
+          "TP": 279
+        }
+      }
+    },
+    "Random Forest": {
+      "umbral": 0.07,
+      "validacion": {
+        "exactitud": 0.9847,
+        "sensibilidad": 0.996,
+        "precision": 0.6466,
+        "f1": 0.7841,
+        "auc": 0.9972,
+        "cost_score": 0.0267,
+        "cm": {
+          "TN": 8535,
+          "FP": 135,
+          "FN": 1,
+          "TP": 247
+        }
+      },
+      "prueba": {
+        "exactitud": 0.9783,
+        "sensibilidad": 1.0,
+        "precision": 0.5911,
+        "f1": 0.743,
+        "auc": 0.9972,
+        "cost_score": 0.0288,
+        "cm": {
+          "TN": 8405,
+          "FP": 193,
+          "FN": 0,
+          "TP": 279
+        }
+      }
+    },
+    "XGBoost": {
+      "umbral": 0.02,
+      "validacion": {
+        "exactitud": 0.986,
+        "sensibilidad": 0.9879,
+        "precision": 0.6676,
+        "f1": 0.7967,
+        "auc": 0.9975,
+        "cost_score": 0.0326,
+        "cm": {
+          "TN": 8548,
+          "FP": 122,
+          "FN": 3,
+          "TP": 245
+        }
+      },
+      "prueba": {
+        "exactitud": 0.9804,
+        "sensibilidad": 1.0,
+        "precision": 0.6159,
+        "f1": 0.7623,
+        "auc": 0.9979,
+        "cost_score": 0.026,
+        "cm": {
+          "TN": 8424,
+          "FP": 174,
+          "FN": 0,
+          "TP": 279
+        }
+      }
+    },
+    "Regla de umbrales": {
+      "umbral": null,
+      "validacion": null,
+      "prueba": {
+        "exactitud": 0.9006,
+        "sensibilidad": 0.9857,
+        "precision": 0.2385,
+        "f1": 0.3841,
+        "auc": null,
+        "cost_score": 0.1455,
+        "cm": {
+          "TN": 7720,
+          "FP": 878,
+          "FN": 4,
+          "TP": 275
+        }
+      }
+    }
+  },
+  "anticipacion_media_min": {
+    "modelo": 55.8,
+    "regla": 61.6
+  },
+  "falsas_alarmas_por_100h_viajes_normales": {
+    "modelo": 3.47,
+    "regla": 521.63
+  },
+  "rul_mae_minutos": 10.42,
+  "importancia_shap": {
+    "lng": 3.8384,
+    "presion_aceite_psi_max": 2.1938,
+    "lat": 2.1062,
+    "vibracion_rms_g": 1.9854,
+    "temperatura_motor_c_max": 1.8465,
+    "vibracion_rms_g_slope": 1.6836,
+    "presion_aceite_psi_mean": 1.6732,
+    "temperatura_motor_c": 1.2956,
+    "vibracion_rms_g_std": 1.0781,
+    "presion_aceite_psi_std": 0.7836,
+    "temperatura_motor_c_slope": 0.7393,
+    "presion_aceite_psi": 0.7097,
+    "temperatura_motor_c_std": 0.6115,
+    "velocidad_kmh": 0.5537,
+    "temperatura_motor_c_mean": 0.457,
+    "rpm": 0.3092,
+    "presion_aceite_psi_slope": 0.2748,
+    "vibracion_rms_g_mean": 0.2706,
+    "vibracion_rms_g_max": 0.2095
+  },
+  "features_usadas": [
+    "lat",
+    "lng",
+    "velocidad_kmh",
+    "rpm",
+    "temperatura_motor_c",
+    "presion_aceite_psi",
+    "vibracion_rms_g",
+    "temperatura_motor_c_mean",
+    "temperatura_motor_c_max",
+    "temperatura_motor_c_std",
+    "temperatura_motor_c_slope",
+    "vibracion_rms_g_mean",
+    "vibracion_rms_g_max",
+    "vibracion_rms_g_std",
+    "vibracion_rms_g_slope",
+    "presion_aceite_psi_mean",
+    "presion_aceite_psi_max",
+    "presion_aceite_psi_std",
+    "presion_aceite_psi_slope"
+  ],
+  "artefacto": "C:\\Users\\Victus\\Documents\\SEGUNDO PROYECTO DE TESIS - PEREZ - FERNANDEZ\\SIGFLO\\APP_WEB\\BACKEND\\app\\ml\\artefactos\\modelo_RegLog-v202610061913.joblib"
+}
