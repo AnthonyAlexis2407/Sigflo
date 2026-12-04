@@ -1,5 +1,7 @@
 # Iteración 3: Ingesta Telemétrica y Centro de Monitoreo
 
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 ## 1. Objetivo Estratégico y Técnico
 Implementar el "corazón reactivo" del sistema. Esta iteración debe resolver la alta disponibilidad y la concurrencia masiva para procesar, validar, persistir y emitir en vivo miles de mensajes telemétricos por segundo provenientes de la flota interprovincial.
 

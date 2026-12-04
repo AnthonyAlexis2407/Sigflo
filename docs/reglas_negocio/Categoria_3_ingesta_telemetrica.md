@@ -1,4 +1,7 @@
 ### RN-TEL-001: Inmutabilidad y Soberanía del Timestamp de Captura
+
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 - **Categoría:** Integridad de Datos / Series Temporales
 - **Descripción:** Toda lectura telemétrica debe indexarse en la base de datos de series temporales utilizando la estampa de tiempo UTC original generada por el microcontrolador en el instante exacto de la medición física del sensor (`ts`). Bajo ninguna circunstancia se permitirá utilizar el reloj del servidor de ingesta como marca de tiempo de la serie temporal, garantizando la consistencia analítica de los datos sincronizados en diferido tras pérdidas de red.
 - **Sustento en Tesis:** Definición conceptual de Serie de Tiempo (Tabla 12), soporte a entornos de conectividad intermitente (Capítulo II) y Anexo 03.

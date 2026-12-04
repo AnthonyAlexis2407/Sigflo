@@ -1,5 +1,7 @@
 # Criterios de Aceptación — Módulo 03: Dispositivos IoT y Hardware Telemétrico
 
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 | ID | Requerimiento | Dado (Given) | Cuando (When) | Entonces (Then) |
 |:---|:---|:---|:---|:---|
 | RF025 | Registrar dispositivo IoT físico | El usuario posee permisos de gestión de hardware y la serie y MAC no están registradas. | El usuario ingresa número de serie, dirección MAC, modelo de hardware y versión de firmware, y presiona "Guardar Dispositivo". | El hardware queda registrado en estado No Asignado con identificador único UUIDv4, se generan sus credenciales criptográficas MQTT y se audita el alta. Asimismo, deben cumplirse las reglas de negocio definidas: RN-ACT-001: Preparación para emparejamiento 1:1. RN-IOT-01: Provisión obligatoria de credenciales antes del enlace. Ante las excepciones previstas: Si la MAC o número de serie ya existen, el sistema rechaza el alta emitiendo error de conflicto. |

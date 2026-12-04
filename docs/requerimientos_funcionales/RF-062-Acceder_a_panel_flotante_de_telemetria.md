@@ -1,4 +1,7 @@
 ### RF062: Acceder a panel flotante de telemetría instantánea al hacer clic en un vehículo
+
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 - **Módulo:** M06 — Monitoreo Cartográfico y Centro de Control
 - **Actor Principal:** Coordinador de Operaciones
 - **Actores Secundarios:** Motor Cartográfico Web, Servicio de Telemetría[cite: 1, 3]

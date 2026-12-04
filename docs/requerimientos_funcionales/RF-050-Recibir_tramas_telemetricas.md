@@ -1,4 +1,7 @@
 ### RF050: Recibir tramas telemétricas continuas en formato JSON a 1 Hz
+
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 - **Módulo:** M05 — Ingesta Telemétrica y Persistencia
 - **Actor Principal:** Dispositivo IoT en Borde (Sistema Externo en Bus)[cite: 1, 3]
 - **Actores Secundarios:** Broker MQTT, Servicio de Ingesta Telemétrica[cite: 1, 3]

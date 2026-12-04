@@ -1,4 +1,7 @@
 ### RF049: Suscribir tópicos MQTT por identificador de dispositivo/vehículo
+
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 - **Módulo:** M05 — Ingesta Telemétrica y Persistencia
 - **Actor Principal:** Servicio de Ingesta Telemétrica (Backend / Consumidor Asíncrono)
 - **Actores Secundarios:** Broker MQTT (EMQX / Eclipse Mosquitto), Servidor de Mensajería

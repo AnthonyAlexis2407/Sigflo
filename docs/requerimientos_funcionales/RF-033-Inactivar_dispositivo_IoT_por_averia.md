@@ -1,4 +1,7 @@
 ### RF033: Inactivar dispositivo IoT por avería o reposición
+
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 - **Módulo:** M03 — Dispositivos IoT y Hardware Telemétrico
 - **Actor Principal:** Administrador del Sistema / Técnico de Soporte
 - **Actores Secundarios:** Base de Datos Transaccional, Broker MQTT[cite: 1]
