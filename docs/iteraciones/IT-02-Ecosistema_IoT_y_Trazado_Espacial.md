@@ -1,5 +1,7 @@
 # Iteración 2: Ecosistema IoT y Trazado Espacial
 
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 ## 1. Objetivo Estratégico y Técnico
 Vincular el mundo físico al digital mediante el aprovisionamiento de dispositivos de hardware y la delimitación matemática de las zonas de operación. Se configurarán las restricciones espaciales mediante polígonos y trazados vectoriales (geocercas) sobre los cuales transitarán las unidades.
 

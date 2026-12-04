@@ -1,4 +1,7 @@
 ### RF136: Exportar series de tiempo telemétricas en formato CSV
+
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 - **Módulo:** M11 — Reportes, KPIs y Exportación
 - **Actor Principal:** Administrador del Sistema / Tesista / Investigador Académico[cite: 1, 3]
 - **Actores Secundarios:** Base de Datos de Series de Tiempo (TimescaleDB / Procedimiento de Exportación en Streaming)[cite: 1, 3]

@@ -1,0 +1,30 @@
+{
+  "modelo": "Regresión logística (class_weight='balanced')",
+  "validacion": "Validación cruzada agrupada por unidad vehicular",
+  "viajes": 200,
+  "viajes_positivos": 78,
+  "umbral": 0.16,
+  "exactitud": 0.58,
+  "sensibilidad": 1.0,
+  "precision": 0.481,
+  "f1": 0.65,
+  "auc": 0.685,
+  "matriz_confusion": {
+    "VN": 38,
+    "FP": 84,
+    "FN": 0,
+    "VP": 78
+  },
+  "features": [
+    "km_serv_obs",
+    "edad",
+    "AID5",
+    "exig_acum5",
+    "hallazgos_obs",
+    "eventos_prev3",
+    "consumo_prev3",
+    "pasajeros",
+    "carga_kg",
+    "fallas_previas"
+  ]
+}

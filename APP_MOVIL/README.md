@@ -1,17 +1,23 @@
-# sigflo_movil
+# SIGFLO – Aplicación móvil del conductor
 
-A new Flutter project.
+Aplicación Flutter que acompaña al conductor durante el viaje.
 
-## Getting Started
+## Funciones
 
-This project is a starting point for a Flutter application.
+- Inicio de sesión del conductor y consulta de sus asignaciones de viaje (`asignaciones_screen.dart`).
+- Cabina de conducción con interfaz de baja distracción: velocidad, estado de conexión y alertas (`cabina_screen.dart`).
+- Justificación de paradas no planificadas desde el modal de parada (`widgets/parada_modal.dart`).
+- Almacenamiento local en SQLite de las justificaciones pendientes cuando no hay cobertura, con sincronización posterior (`db/database_helper.dart`).
 
-A few resources to get you started if this is your first Flutter project:
+## Tecnología
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Flutter (Dart) · provider · http · shared_preferences · sqflite
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Ejecución
+
+```bash
+flutter pub get
+flutter run        # la URL del backend se define en lib/services/api_service.dart (baseUrl)
+```
+
+> `services/telemetry_service.dart` simula la velocidad y la conectividad para las pruebas de la interfaz; no requiere hardware IoT.

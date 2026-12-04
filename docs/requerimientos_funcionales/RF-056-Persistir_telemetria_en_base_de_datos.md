@@ -1,4 +1,7 @@
 ### RF056: Persistir telemetría en base de datos de series de tiempo con timestamp de captura
+
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 - **Módulo:** M05 — Ingesta Telemétrica y Persistencia
 - **Actor Principal:** Servicio de Ingesta Telemétrica (Backend)
 - **Actores Secundarios:** Base de Datos de Series de Tiempo (TimescaleDB / Hypertable PostgreSQL)[cite: 1, 3]

@@ -1,5 +1,7 @@
 # Criterios de Aceptación — Módulo 05: Ingesta Telemétrica y Persistencia
 
+> **Nota de alcance (tesis v24).** Este documento corresponde al diseño inicial con hardware IoT propio. En la tesis se conserva como **módulo opcional para una etapa futura de instrumentación**; la versión evaluada usa los datos operativos por viaje que la empresa ya genera (GPS del proveedor, manifiestos, vales, inspecciones y órdenes de trabajo). Ver [coherencia tesis–repositorio](../CONSISTENCIA_TESIS_REPOSITORIO.md).
+
 | ID | Requerimiento | Dado (Given) | Cuando (When) | Entonces (Then) |
 |:---|:---|:---|:---|:---|
 | RF049 | Suscribir tópicos MQTT por identificador de dispositivo/vehículo | El Broker MQTT se encuentra inicializado y el microservicio de ingesta posee credenciales válidas. | El servicio de ingesta inicia, se conecta al broker y envía el comando de suscripción al tópico comodín compartido `$share/grupo_ingesta/flota/+/telemetria`. | El backend mantiene un canal abierto y permanente para recibir telemetría continua. Asimismo, deben cumplirse las reglas de negocio definidas: RN-ING-01: Suscripción compartida obligatoria para evitar duplicados. Ante excepciones previstas: Si las credenciales son inválidas, el broker rechaza la conexión y el servicio registra un error crítico forzando reinicio. |

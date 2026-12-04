@@ -1,0 +1,27 @@
+# Entornos y secretos
+.env
+*.env
+!.env.example
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Vite
+node_modules/
+dist/
+*.log
+
+# Flutter
+APP_MOVIL/.dart_tool/
+APP_MOVIL/build/
+APP_MOVIL/.flutter-plugins*
+
+# Sistema
+.DS_Store
+Thumbs.db
